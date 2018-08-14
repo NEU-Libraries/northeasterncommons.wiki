@@ -33,6 +33,6 @@ This page will outline the steps to take to create a new Network on Northeastern
 `insert into wp_sitemeta (site_id,meta_key,meta_value) values ({new network}, 'society_id', '{society}');`
 
 ### WordPress Code
-* Add new network to BP Member Types and BP Groups Types in [society-settings.php](https://github.com/NEU-Libraries/nucommons/blob/master/wp-content/plugins/neu-commons/society-settings.php#L16)
+* Add new network to BP Member Types and BP Groups Types in [society-settings.php](https://github.com/NEU-Libraries/humanities-commons/blob/master/society-settings.php#L16)
 
 
