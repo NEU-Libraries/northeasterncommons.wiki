@@ -8,7 +8,7 @@ This page will outline the steps to take to create a new Network on Northeastern
 * Create network in the [Network Admin](https://northeasterncommons.org/wp-admin/network/admin.php?page=networks)
 * Network Activate the following plugins in the network admin of the network you just created (XXX.northeasterncommons.org/wp-admin/network/plugins.php):
 * * First activate and configure Shibboleth
-* * Next activate and configure Commons In A Box (Make sure that BuddyPress is active before proceeding)
+* * BuddyPress
 * * Akismet Anti Spam
 * * Beaver Builder Plugin
 * * BuddyDrive
@@ -18,6 +18,7 @@ This page will outline the steps to take to create a new Network on Northeastern
 * * Events Manager
 * * iThemes Security
 * * All NEU plugins
+* * Activate any other plugins desired (compare with other networks)
 * On the new site created as the base network site (XXX.northeasterncommons.org/wp-admin):
 * * Activate *NEU Commons* Theme
 * * Add all pages required for BP
