@@ -36,4 +36,7 @@ This page will outline the steps to take to create a new Network on Northeastern
 ### WordPress Code
 * Add new network to BP Member Types and BP Groups Types in [society-settings.php](https://github.com/NEU-Libraries/humanities-commons/blob/master/society-settings.php#L16)
 
+### ElasticSearch
+* Add new network to array in `bin/all_networks_wp.bash`
+
 
