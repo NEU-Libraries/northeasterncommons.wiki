@@ -7,4 +7,4 @@ For most plugins it is enough to just run `composer update` to perform the updat
 _Note: When on the production site, instead of running `composer update` run `./update.sh` in the root project directory (the same directory that `composer.json` is located). `update.sh` will handle the appropriate PHP config for the server.
 
 ## Adding / Removing Plugins
-To add or remove a plugin, create / remove the reference in the `require` block in `composer.json`. If this plugin is a repository then add / remove the corresponding definition in the `respositories` block.
+To add or remove a plugin, create / remove the reference in the `require` block in `composer.json`. If this plugin is a repository then add / remove the corresponding definition in the `repositories` block.
