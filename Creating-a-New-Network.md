@@ -41,4 +41,4 @@ This page will outline the steps to take to create a new Network on Northeastern
 
 
 ### BuddyPress
-* Go to XXX.northeasterncommons.org/wp/wp-admin/network/settings.php?page=bp-components, and enable all of the components.  
+* Go to (XXX.northeasterncommons.org/wp/wp-admin/network/settings.php?page=bp-components), and enable all of the components.  
