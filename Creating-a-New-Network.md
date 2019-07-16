@@ -40,3 +40,5 @@ This page will outline the steps to take to create a new Network on Northeastern
 * Add new network to array in `bin/all_networks_wp.bash`
 
 
+### BuddyPress
+* Go to *XXX.northeasterncommons.org/wp/wp-admin/network/settings.php?page=bp-components*, and enable all of the components.  
