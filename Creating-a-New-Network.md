@@ -5,8 +5,8 @@ This page will outline the steps to take to create a new Network on Northeastern
 * Ensure that an SSL certificate has been set up for the network (XXX.northeasterncommons.org)
 
 ### WordPress Admin
-* Create network in the [Network Admin](https://northeasterncommons.org/wp-admin/network/admin.php?page=networks)
-* Network Activate the following plugins in the network admin of the network you just created (XXX.northeasterncommons.org/wp-admin/network/plugins.php):
+* Create network in the [Network Admin](https://northeasterncommons.org/wp/wp-admin/network/admin.php?page=networks)
+* Network Activate the following plugins in the network admin of the network you just created (XXX.northeasterncommons.org/wp/wp-admin/network/plugins.php):
 * * First activate and configure Shibboleth
 * * BuddyPress
 * * Akismet Anti Spam
@@ -19,7 +19,7 @@ This page will outline the steps to take to create a new Network on Northeastern
 * * iThemes Security
 * * All NEU plugins
 * * Activate any other plugins desired (compare with other networks)
-* On the new site created as the base network site (XXX.northeasterncommons.org/wp-admin):
+* On the new site created as the base network site (XXX.northeasterncommons.org/wp/wp-admin):
 * * Activate *NEU Commons* Theme
 * * Add all pages required for BP
 * * Create site menu
