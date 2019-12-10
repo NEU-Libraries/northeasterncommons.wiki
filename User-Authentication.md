@@ -6,4 +6,4 @@ Logic is in place to handle automatic group assignments as well, but that config
 Shibboleth is the default authentication method on the commons, GSE, PHD, and gradstudent networks. To log in to these sites, visit [site_domain]/wp/wp-login.php
 
 ## Social Login
-The NeXT network implements social login for Google and Twitter. Customizations for this are handled in the [HC Custom plugin](https://github.com/NEU-Libraries/hc-custom/blob/master/includes/northeastern-social-signon.php)
+The NExT network implements social login for Google and Twitter. Customizations for this are handled in the [HC Custom plugin](https://github.com/NEU-Libraries/hc-custom/blob/master/includes/northeastern-social-signon.php)
