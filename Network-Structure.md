@@ -7,6 +7,7 @@ Here is the current network structure for Northeastern Commons (you can find the
 * [GSE](https://gse.northeasterncommons.org)
 * [NExT](https://next.northeasterncommons.org)
 * [GradStudentNetwork](https://gradstudentnetwork.northeasterncommons.org)
+* [BARI](https://bari.northeasterncommons.org)
 
 Each of these networks may have multiple group blogs attached to them. These can be found under _Sites_ in the network panel.
 
